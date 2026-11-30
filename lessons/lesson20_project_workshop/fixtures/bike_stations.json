@@ -1,0 +1,54 @@
+{
+  "source": "Synthetic classroom data",
+  "captured_at": "2027-01-24T09:30:00+08:00",
+  "stations": [
+    {
+      "station_id": "A-01",
+      "district": "甲區",
+      "available": "12",
+      "capacity": 25
+    },
+    {
+      "station_id": "A-02",
+      "district": "甲區",
+      "available": "7",
+      "capacity": 22
+    },
+    {
+      "station_id": "B-01",
+      "district": "乙區",
+      "available": "8",
+      "capacity": 20
+    },
+    {
+      "station_id": "B-02",
+      "district": "乙區",
+      "available": "16",
+      "capacity": 25
+    },
+    {
+      "station_id": "B-02",
+      "district": "乙區",
+      "available": "14",
+      "capacity": 25
+    },
+    {
+      "station_id": "C-01",
+      "district": "丙區",
+      "available": "4",
+      "capacity": 18
+    },
+    {
+      "station_id": "C-02",
+      "district": "丙區",
+      "available": "缺值",
+      "capacity": 20
+    },
+    {
+      "station_id": "C-03",
+      "district": "丙區",
+      "available": "21",
+      "capacity": 12
+    }
+  ]
+}
