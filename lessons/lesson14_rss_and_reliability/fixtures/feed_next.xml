@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"><channel>
+<title>合成城市新聞</title><link>https://example.org/</link><description>供課堂實作使用的虛構內容</description>
+<item><title>市集公布週末活動</title><link>https://example.org/news/3</link><category>文化</category><pubDate>Sat, 16 Jan 2027 08:00:00 +0800</pubDate></item>
+<item><title>開放資料增列公車到站資訊</title><link>https://example.org/news/4</link><category>交通</category><pubDate>Sat, 16 Jan 2027 10:00:00 +0800</pubDate></item>
+<item><title>展覽開放線上預約</title><link>https://example.org/news/5</link><category>文化</category><pubDate>Sun, 17 Jan 2027 08:00:00 +0800</pubDate></item>
+<item><title>新增公共自行車租借站</title><link>https://example.org/news/6</link><category>交通</category><pubDate>Sun, 17 Jan 2027 09:00:00 +0800</pubDate></item>
+<item><title>河濱步道重新開放</title><link>https://example.org/news/7</link><category>環境</category><pubDate>Sun, 17 Jan 2027 10:00:00 +0800</pubDate></item>
+</channel></rss>
