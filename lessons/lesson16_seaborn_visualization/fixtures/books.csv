@@ -1,0 +1,13 @@
+book_id,category,price,rating
+1,Travel,20,2
+2,Travel,25,4
+3,Travel,35,5
+4,Travel,45,3
+5,Fiction,15,3
+6,Fiction,17,5
+7,Fiction,25,5
+8,Fiction,60,4
+9,Science,22,1
+10,Science,28,3
+11,Science,31,4
+12,Science,52,4

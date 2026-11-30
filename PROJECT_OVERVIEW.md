@@ -46,11 +46,12 @@ flowchart LR
 
 - `README.md`：總入口、教材約定、環境安裝和各堂連結。
 - `lessons/lessonNN_*/README.md`：該堂成果、先備條件、練習流程與常見問題。
-- `lessonNN_learning.py`：逐步示範。多數使用 `# %%` 分格；Lesson 09、10 是需從終端機啟動的腳本。
-- `lessonNN_exercises.py`：學員練習與自我檢查。
-- `lessonNN_homework.py`：課後延伸練習。
+- `lessonNN_learning.ipynb`：逐格示範。
+- `lessonNN_exercises.ipynb`：學員練習與自我檢查。
+- `lessonNN_homework.ipynb`：課後延伸練習。
 - `fixtures/`：本機快照與示範資料，可供離線練習。
-- `COURSE_SYLLABUS.md`：21 堂課的目標、產出和範圍。
+- `COURSE_SYLLABUS.md`：21 個單元的目標、產出和範圍。
+- `SCHEDULE.md`：各日期的實際時段、合併單元和專題進度。
 - `tools/`：本機練習站、資料快照建置與教材驗證等教師支援工具。
 
 部分解答與教師備課內容不對學生發布。教師專用內容請以正式課程發放版本為準。

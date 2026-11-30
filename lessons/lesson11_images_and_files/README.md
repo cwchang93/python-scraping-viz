@@ -18,7 +18,7 @@
   - `/gallery`：圖庫頁，17 個 `<img>`：12 張書的封面、3 張其他圖片，加上 2 張有問題的（`missing.jpg` 回 404；`fake.jpg` 回 200 但內容是網頁）。其中 `cover_02.jpg` 的網址帶 `?v=3`，`cover_12.jpg` 是懶載入（`src` 是佔位圖 `loading.gif`，真正的網址在 `data-src`）。
   - `/images/<檔名>`：圖片本身。
   - `/files/price_list.csv`（帶 `Content-Disposition`）、`/files/big.bin`（2 MiB，用來示範串流）。
-- 開課前跑一次 `python tools/validate_lessons.py --lesson 10 --run`（約 10 秒）。
+- 開課前跑一次 `python tools/validate_lessons.py --lesson 11 --run`（約 10 秒）。
 - `fixtures/gallery/` 裡的 12 張封面是從 books.toscrape.com（練習用網站）各書詳細頁抓下來的圖，另外 3 張（`banner.png`、`landscape.jpg`、`icon.png`）是程式產生的，刻意做成有透明（RGBA）、很大、很小。重建：`python tools/build_fixtures.py images`（約 50 秒，需要網路與 Pillow）。重建後請核對各檔寫死的數字（見下方「標準答案」）。
 - 實測環境：Pillow 12.3、macOS。練習用到的都是 Pillow 10 以後穩定的 API。
 
