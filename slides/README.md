@@ -3,7 +3,7 @@
 簡報放在 Google Drive 資料夾 [Python 爬蟲課](https://drive.google.com/drive/folders/16N3d2nqiHb6HCiasWV_wyOQ0wlmrLxHS)。
 每堂的內容寫在 `slides/lessonNN.py`，版型沿用 course_v2 的 Lesson 19 簡報。
 
-## 已完成
+## 已上傳 Google Slides
 
 | 堂次 | 主題 | 內容檔 | Google Slides |
 |---|---|---|---|
@@ -21,6 +21,25 @@
 
 版型來源：Lesson 19 簡報，ID `1xw_J_QN45gv4TR_QvVuJJxKO3ddS4LxKxWlb4x0Ae1c`。
 `l19_template_catalog.json` 記錄了版型每一頁的元素 ID 與原文。
+
+## 後半段簡報原始碼
+
+可在專案根目錄執行 `python tools/render_remaining_slides.py` 產出 `output/lesson12-21-slides.html`。用瀏覽器開啟即可離線投影，以單元下拉選單或左右方向鍵切換。
+
+| 課綱單元 | 主題 | 內容檔 |
+|---|---|---|
+| Lesson 12 | 財經資料 | [lesson12.py](lesson12.py) |
+| Lesson 13 | PTT | [lesson13.py](lesson13.py) |
+| Lesson 14 | RSS 與穩定更新 | [lesson14.py](lesson14.py) |
+| Lesson 15 | 文字斷詞與詞頻 | [lesson15.py](lesson15.py) |
+| Lesson 16 | Seaborn | [lesson16.py](lesson16.py) |
+| Lesson 17 | Plotly | [lesson17.py](lesson17.py) |
+| Lesson 18 | NetworkX 選修 | [lesson18.py](lesson18.py) |
+| Lesson 19 | HTML 與網頁發布 | [lesson19.py](lesson19.py) |
+| Lesson 20 | 專題工作坊 | [lesson20.py](lesson20.py) |
+| Lesson 21 | 專題發表 | [lesson21.py](lesson21.py) |
+
+Lesson 12–21 的內容檔可用下列原有流程套入 Google Slides 版型。
 
 ## 新增一堂簡報
 

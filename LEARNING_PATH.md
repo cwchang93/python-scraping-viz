@@ -74,8 +74,8 @@ Python Tutorial 對照表和補課連結在[課程入口](lessons/lesson00_getti
 
 ## 目前教材進度
 
-- **已完成：Lesson 01–11**，包含語法暖身、對應 README、learning、exercises、homework 與練習資料。
-- **課綱規劃：Lesson 12–21**，請把後半段當作課程藍圖；實際教材會隨製作進度補上。
+- **Lesson 01–11**：語法暖身、HTTP、HTML、pandas、API、Selenium、圖片。教材從[專案首頁](README.md)進入。
+- **Lesson 12–21**：財經、PTT、RSS、文字、圖表、發布與期末專題。教材與上課日期見[實際課表](SCHEDULE.md)。
 - **建議自學順序：**依序完成 01–11；若特別想學某個工具，也先確認該堂 README 的先備條件。Lesson 09–10 需要 Chrome，並使用 Notebook 逐格示範。
 
 每堂的具體學習成果和課後練習請看[完整課綱](COURSE_SYLLABUS.md)與[專案首頁](README.md)。

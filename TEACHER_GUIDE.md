@@ -2,6 +2,8 @@
 
 ## 每堂固定節奏（180 分鐘）
 
+合併授課或延長時段請用[實際課表](SCHEDULE.md)和各單元 README 的時間分配。12/20 起的專題有獨立練習與互測時間。
+
 | 時間 | 活動 |
 |---|---|
 | 0–15 | 回顧、情境問題、今日成果預覽 |
@@ -27,6 +29,8 @@
 1. `python tools/build_fixtures.py all` 重新抓取（約 8 分鐘，每個請求間隔 1 秒；`selenium` 目標需要 Chrome，`images` 目標需要 Pillow）。也可以只重建一部分：`books`、`quotes`、`api`、`selenium`、`images`。
 2. 檢查各堂 `exercises` 與 `solutions` 裡寫死的數字（筆數、總價、國家數等），必要時更新標準答案。
 3. 重新執行 `python tools/validate_lessons.py --run`。
+
+第 12–21 單元的練習快照是隨教材提供的合成資料，課堂不需重抓。若自訂資料，請同步更新 Notebook 的檢查值。
 
 ## 本機練習站與 Selenium
 

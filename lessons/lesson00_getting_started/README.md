@@ -117,5 +117,6 @@ python -m pip install jupyter
 
 - [爬蟲課學習路徑](../../LEARNING_PATH.md)：按能力階段理解每一組課程的目的。
 - [專案大綱](../../PROJECT_OVERVIEW.md)：查看從網頁到資料分析成果的全貌。
-- [完整課綱](../../COURSE_SYLLABUS.md)：查看 21 堂課的主題和產出。
-- [各堂教材入口](../../README.md#快速入口)：直接進入 Lesson 01–11。
+- [完整課綱](../../COURSE_SYLLABUS.md)：查看 21 個單元的主題和產出。
+- [各堂教材入口](../../README.md#快速入口)：直接進入 Lesson 01–21。
+- [實際課表](../../SCHEDULE.md)：查看日期、上課時間與專題進度。
