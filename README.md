@@ -17,3 +17,7 @@
 4. 由上到下執行教學 Notebook；練習與作業先完成 TODO。
 
 部分練習使用 `tools/practice_site.py` 本機練習站；請依 Notebook 指示啟動與關閉。
+
+## 課前複習
+
+- [Lesson 05–06 學生複習 Notebook](review/lesson05-06-student-practice.ipynb)，建議先花 15–20 分鐘作答。
