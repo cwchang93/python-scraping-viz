@@ -4,6 +4,8 @@
 
 ## 快速入口
 
+- [依日期下載學生教材](STUDENT_MATERIALS.md)
+
 - 第一堂｜Python 語法暖身與爬蟲先備：[Lesson 01](lessons/lesson01_python_warmup/README.md)
 - 課程自學入口與環境準備：[開始自學](lessons/lesson00_getting_started/README.md)
 - 學習路徑：[LEARNING_PATH.md](LEARNING_PATH.md)
