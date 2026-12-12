@@ -12,3 +12,6 @@ __pycache__/
 output/
 
 .DS_Store
+
+# Review solutions remain on the teacher machine
+review/*solutions*.ipynb
