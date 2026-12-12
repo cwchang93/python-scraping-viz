@@ -1,0 +1,160 @@
+{
+  "source": "synthetic classroom data",
+  "prices": [
+    {
+      "date": "2027-01-11",
+      "symbol": "ALFA",
+      "close": "108"
+    },
+    {
+      "date": "2027-01-08",
+      "symbol": "ALFA",
+      "close": "106"
+    },
+    {
+      "date": "2027-01-07",
+      "symbol": "ALFA",
+      "close": "105"
+    },
+    {
+      "date": "2027-01-06",
+      "symbol": "ALFA",
+      "close": "101"
+    },
+    {
+      "date": "2027-01-05",
+      "symbol": "ALFA",
+      "close": "102"
+    },
+    {
+      "date": "2027-01-04",
+      "symbol": "ALFA",
+      "close": "100"
+    },
+    {
+      "date": "2027-01-11",
+      "symbol": "BETA",
+      "close": "190"
+    },
+    {
+      "date": "2027-01-08",
+      "symbol": "BETA",
+      "close": "194"
+    },
+    {
+      "date": "2027-01-07",
+      "symbol": "BETA",
+      "close": "195"
+    },
+    {
+      "date": "2027-01-06",
+      "symbol": "BETA",
+      "close": "201"
+    },
+    {
+      "date": "2027-01-05",
+      "symbol": "BETA",
+      "close": "198"
+    },
+    {
+      "date": "2027-01-04",
+      "symbol": "BETA",
+      "close": "200"
+    },
+    {
+      "date": "2027-01-11",
+      "symbol": "GAMMA",
+      "close": "1,230"
+    },
+    {
+      "date": "2027-01-08",
+      "symbol": "GAMMA",
+      "close": "1,215"
+    },
+    {
+      "date": "2027-01-07",
+      "symbol": "GAMMA",
+      "close": "1,210"
+    },
+    {
+      "date": "2027-01-06",
+      "symbol": "GAMMA",
+      "close": "1,203"
+    },
+    {
+      "date": "2027-01-05",
+      "symbol": "GAMMA",
+      "close": "1,205"
+    },
+    {
+      "date": "2027-01-04",
+      "symbol": "GAMMA",
+      "close": "1,200"
+    },
+    {
+      "date": "2027-01-11",
+      "symbol": "DELTA",
+      "close": "400"
+    },
+    {
+      "date": "2027-01-08",
+      "symbol": "DELTA",
+      "close": "395"
+    },
+    {
+      "date": "2027-01-07",
+      "symbol": "DELTA",
+      "close": "403"
+    },
+    {
+      "date": "2027-01-06",
+      "symbol": "DELTA",
+      "close": "401"
+    },
+    {
+      "date": "2027-01-05",
+      "symbol": "DELTA",
+      "close": "397"
+    },
+    {
+      "date": "2027-01-04",
+      "symbol": "DELTA",
+      "close": "400"
+    },
+    {
+      "date": "2027-01-11",
+      "symbol": "OMEGA",
+      "close": "57"
+    },
+    {
+      "date": "2027-01-08",
+      "symbol": "OMEGA",
+      "close": "54"
+    },
+    {
+      "date": "2027-01-07",
+      "symbol": "OMEGA",
+      "close": "55"
+    },
+    {
+      "date": "2027-01-06",
+      "symbol": "OMEGA",
+      "close": "52"
+    },
+    {
+      "date": "2027-01-05",
+      "symbol": "OMEGA",
+      "close": "53"
+    },
+    {
+      "date": "2027-01-04",
+      "symbol": "OMEGA",
+      "close": "50"
+    },
+    {
+      "date": "2027-01-06",
+      "symbol": "GAMMA",
+      "close": "暫缺"
+    }
+  ]
+}
