@@ -32,6 +32,7 @@
 ## 教材檔案
 
 - `lesson04_learning.ipynb`：16 個教學單元。
+- [PTT 熱門新聞示範](lesson04_ptt_news_demo.ipynb)（選用）：上完 CSS 選擇器後，練習取出完整標題，再用關鍵字篩選。預設用範例 HTML，可離線執行。
 - `lesson04_exercises.ipynb`：15 題分級練習，只用本機 HTML；第 11–15 題以書店頁面練 selector 範圍、class 篩選、缺值保護與資料整理。
 - `lesson04_solutions.ipynb`：教師解答，含作業參考解答（不進 git）。
 - `lesson04_homework.ipynb`：3 題課後作業。
